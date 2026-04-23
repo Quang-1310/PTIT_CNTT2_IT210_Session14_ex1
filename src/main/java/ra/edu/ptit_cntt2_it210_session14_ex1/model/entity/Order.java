@@ -1,4 +1,4 @@
-package ra.edu.ptit_cntt2_it210_session14_ex1.model;
+package ra.edu.ptit_cntt2_it210_session14_ex1.model.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

@@ -4,8 +4,8 @@ import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Repository;
-import ra.edu.ptit_cntt2_it210_session14_ex1.model.Order;
-import ra.edu.ptit_cntt2_it210_session14_ex1.model.Wallet;
+import ra.edu.ptit_cntt2_it210_session14_ex1.model.entity.Order;
+import ra.edu.ptit_cntt2_it210_session14_ex1.model.entity.Wallet;
 
 @Repository
 public class PaymentRepository {
